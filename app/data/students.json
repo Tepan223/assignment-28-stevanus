@@ -1,0 +1,22 @@
+[
+  { "id": "1", "name": "Pipin", "age": 16, "className": "XI RPL" },
+  { "id": "2", "name": "Tepan", "age": 17, "className": "XII RPL" },
+  { "id": "3", "name": "Lionel", "age": 15, "className": "X AKL" },
+  { "id": "4", "name": "Kevin", "age": 16, "className": "XI AKL" },
+  { "id": "5", "name": "Hugo", "age": 17, "className": "XII AKL" },
+  { "id": "6", "name": "Anton", "age": 16, "className": "XI TKJ" },
+  { "id": "7", "name": "Budi", "age": 15, "className": "X TKJ" },
+  { "id": "8", "name": "Citra", "age": 17, "className": "XII RPL" },
+  { "id": "9", "name": "Diana", "age": 16, "className": "XI DKV" },
+  { "id": "10", "name": "Eko", "age": 15, "className": "X DKV" },
+  { "id": "11", "name": "Farah", "age": 17, "className": "XII BDP" },
+  { "id": "12", "name": "Gilang", "age": 16, "className": "XI BDP" },
+  { "id": "13", "name": "Hana", "age": 15, "className": "X BDP" },
+  { "id": "14", "name": "Indra", "age": 17, "className": "XII TKR" },
+  { "id": "15", "name": "Joko", "age": 16, "className": "XI TKR" },
+  { "id": "16", "name": "Karin", "age": 15, "className": "X TKR" },
+  { "id": "17", "name": "Lina", "age": 16, "className": "XI OTKP" },
+  { "id": "18", "name": "Miko", "age": 17, "className": "XII OTKP" },
+  { "id": "19", "name": "Nina", "age": 15, "className": "X RPL" },
+  { "id": "20", "name": "Oscar", "age": 16, "className": "XI MM" }
+]
